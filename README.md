@@ -1,16 +1,25 @@
-## Hi there 👋
+<h2>👋 Hi there! I'm <span style="color:#4CAF50;">Monika Mann</span></h2>
 
-<!--
-**Monika-NST/Monika-NST** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <strong>🎓 Assistant Professor at NST, Rishihood University</strong><br>
+  I’m passionate about <strong>DevOps</strong> and love exploring tools like 
+  <code>Git 🧭</code>, <code>Docker 🐳</code>, and <code>Kubernetes ☸️</code> 
+  to simplify complex infrastructure and automation concepts.
+</p>
 
-Here are some ideas to get you started:
+<p>
+  ✨ I believe in the power of <strong>positivity</strong> and 
+  <strong>manifestation</strong> — that with the right mindset and effort, 
+  we can turn ideas into impactful realities.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  🌱 Always learning, always growing — and always excited to share knowledge 
+  and collaborate on new ideas!
+</p>
+
+<hr>
+
+<p align="center">
+  <em>“Think it. Work for it. Manifest it.” ✨</em>
+</p>
